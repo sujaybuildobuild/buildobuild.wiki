@@ -5,3 +5,7 @@ Similar Websites
 papertostone .com
 buildingekart .com
 https://angel.co/construction
+
+Additional Ideas.
+
+1. Using sensors to monitor building health. Project them on a dashboard.
