@@ -10,3 +10,6 @@ https://angel.co/construction
 Additional Ideas.
 
 1. Using sensors to monitor building health. Project them on a dashboard.
+
+Questions
+1. Will the supplier ever login to the app ? Should this be managed by back office staff from buildobuild ?
